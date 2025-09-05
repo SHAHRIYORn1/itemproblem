@@ -22,10 +22,6 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        binding.adduser.setOnClickListener {
-            var intent = Intent(this, StudentActivity2::class.java)
-            startActivity(intent)
-        }
 
         try {
             val dbbbbbb = Appdatabase.getDb(this).getdbb()

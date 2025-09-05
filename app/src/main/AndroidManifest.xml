@@ -12,10 +12,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SqlLite">
         <activity
-            android:name=".StudentActivity2"
+            android:name=".UzerActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".TanlashActivity"
+            android:exported="false" />
+        <activity
+            android:name=".database.ParolActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -23,6 +29,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".MenyuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StudentActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
